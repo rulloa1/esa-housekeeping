@@ -1,8 +1,8 @@
 const recipient = process.argv[2] || "";
-const subject = "Access Credentials: ESA Houston IAH Housekeeping Operations Platform";
+const subject = "Access Credentials: Demo Suites Houston IAH Housekeeping Operations Platform";
 const body = `Dear General Manager,
 
-Your executive access to the Extended Stay America Suites — Houston IAH Airport Housekeeping Operations Platform is now active.
+Your executive access to the Demo Suites — Houston IAH Airport Housekeeping Operations Platform is now active.
 
 ==================================================
 SIGN-IN CREDENTIALS & ACCESS

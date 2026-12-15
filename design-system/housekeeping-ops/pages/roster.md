@@ -1,8 +1,8 @@
-# Inspection Page Overrides
+# Roster Page Overrides
 
-> **PROJECT:** esa-housekeeping
-> **Generated:** 2026-10-13 15:50:07
-> **Page Type:** Search Results
+> **PROJECT:** housekeeping-ops
+> **Generated:** 2026-10-13 15:50:14
+> **Page Type:** General
 
 > ⚠️ **IMPORTANT:** Rules in this file **override** the Master file (`design-system/MASTER.md`).
 > Only deviations from the Master are documented here. For all other rules, refer to the Master.
@@ -30,7 +30,8 @@
 
 ### Component Overrides
 
-- No overrides — use Master component specs
+- Avoid: Layout shift when fonts load
+- Avoid: Insert compact text or media without a layout strategy
 
 ---
 
@@ -42,5 +43,5 @@
 
 ## Recommendations
 
-- Refer to MASTER.md for all design rules
-- Add specific overrides as needed for this page
+- Typography: Reserve space with fallback font
+- Layout: Reserve appropriate space or keep async states in a stable content-driven container

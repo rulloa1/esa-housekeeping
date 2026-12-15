@@ -1,4 +1,4 @@
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 // Authentication and Authorization with Signed HMAC Cookies
 import { createHash, createHmac, timingSafeEqual } from "node:crypto";
 import { cookies } from "next/headers";

@@ -170,8 +170,8 @@ export function WorkloadDistribution({
               fontWeight: 600,
               padding: "4px 10px",
               borderRadius: "var(--radius-pill)",
-              backgroundColor: "var(--esa-brown-soft)",
-              color: "var(--esa-brown)",
+              backgroundColor: "var(--brand-brown-soft)",
+              color: "var(--brand-brown)",
               border: "1px solid var(--border-default)",
               cursor: "pointer",
               display: "inline-flex",
@@ -244,7 +244,7 @@ export function WorkloadDistribution({
                   ? "2px solid var(--color-primary)"
                   : "1px solid var(--border-default)",
                 backgroundColor: isSelected
-                  ? "var(--esa-green-soft)"
+                  ? "var(--brand-green-soft)"
                   : isUnassigned && att.total > 0
                   ? "var(--st-dirty-bg)"
                   : "var(--bg-muted, #F1F5F9)",

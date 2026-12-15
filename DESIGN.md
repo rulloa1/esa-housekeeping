@@ -1,15 +1,15 @@
-# ESA Housekeeping — Design System
+# Housekeeping Ops — Design System
 
-Design tokens and patterns for the Extended Stay America housekeeping tool.
+Design tokens and patterns for the Demo Suites housekeeping tool.
 
 ## Brand
 
 | Token | Value | Usage |
 |-------|-------|-------|
-| `esa-navy` | `#1B3A5F` | Primary brand, headers, active states |
-| `esa-navy-dark` | `#132A45` | Gradient endpoints, dark accents |
-| `esa-amber` | `#E8912D` | Accent, "due" status, guest notes |
-| `esa-amber-light` | `#F5A84A` | Hover states, dark mode accent |
+| `brand-navy` | `#1B3A5F` | Primary brand, headers, active states |
+| `brand-navy-dark` | `#132A45` | Gradient endpoints, dark accents |
+| `brand-amber` | `#E8912D` | Accent, "due" status, guest notes |
+| `brand-amber-light` | `#F5A84A` | Hover states, dark mode accent |
 
 ## Semantic Colors
 
@@ -33,7 +33,7 @@ Design tokens and patterns for the Extended Stay America housekeeping tool.
 
 | Token | Light Value | Dark Value |
 |-------|-------------|------------|
-| `esa-navy` | `#1B3A5F` | `#2563EB` |
+| `brand-navy` | `#1B3A5F` | `#2563EB` |
 | `surface` | `#F8FAFC` | `#0F172A` |
 | `surface-raised` | `#FFFFFF` | `#1E293B` |
 | `card` | `#FFFFFF` | `#1E293B` |
@@ -98,10 +98,10 @@ Respect `prefers-reduced-motion` — collapse all durations to 0.01ms.
 
 | Status | Dot Color | Badge BG | Badge Text |
 |--------|-----------|----------|------------|
-| Due | `esa-amber` | `rgba(232,145,45,0.12)` | `#B5711F` |
+| Due | `brand-amber` | `rgba(232,145,45,0.12)` | `#B5711F` |
 | Done | `success` | `rgba(5,150,105,0.1)` | `#047857` |
 | Declined | `declined` | `rgba(148,163,184,0.15)` | `muted` |
-| Checkout | `esa-navy` | `rgba(27,58,95,0.1)` | `esa-navy` |
+| Checkout | `brand-navy` | `rgba(27,58,95,0.1)` | `brand-navy` |
 
 "Due" status includes a pulse animation ring (4px rgba halo).
 
@@ -137,7 +137,7 @@ All buttons: `radius-md`, padding `0.875rem 1.125rem`, weight 600.
 
 - Background: `surface-raised`
 - Border-top: 1px `border`
-- Active indicator: 3px bar, `esa-navy`, centered under icon
+- Active indicator: 3px bar, `brand-navy`, centered under icon
 - Icon size: 22×22, stroke-width 1.75
 - Label: 0.6875rem, weight 600
 
@@ -151,6 +151,6 @@ All buttons: `radius-md`, padding `0.875rem 1.125rem`, weight 600.
 ## Accessibility
 
 - Minimum tap target: 44×44px
-- Focus: 2px solid `esa-navy`, offset 2px
+- Focus: 2px solid `brand-navy`, offset 2px
 - Reduced motion: all animations/transitions disabled
 - Color contrast: All text meets WCAG AA on respective backgrounds

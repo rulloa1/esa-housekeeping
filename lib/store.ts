@@ -1,4 +1,4 @@
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 // Enterprise Store with Redis TCP, Upstash REST, and In-Memory Fallback
 import { createClient } from "redis";
 import type { RoomDoc, SuiteDocs, RoomStatus, RoomPriority, ServiceType } from "./models";
@@ -97,9 +97,9 @@ export function generateDefaultSuites(presetId?: string): SuiteDocs {
   const roomsPerFloor = hotel.propertyLayout.roomsPerFloor || 32;
   const roomTypes = hotel.propertyLayout.roomTypes || ["Queen Studio", "King Suite", "Double Queen", "Deluxe Studio"];
 
-  // Use authentic suite IDs from evacuation plan when ESA preset is active
-  const isEsa = !presetId || presetId === "esa";
-  const suiteIds = isEsa
+  // Use the demo property's own suite numbering when the default preset is active
+  const isDefault = !presetId || presetId === "demo";
+  const suiteIds = isDefault
     ? SUITES
     : Array.from({ length: floors }, (_, f) =>
         Array.from({ length: roomsPerFloor }, (_, r) => `${f + 1}${String(r + 1).padStart(2, "0")}`)

@@ -1,4 +1,4 @@
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 // Lock-screen notifications (Web Push) for staff phones and iPads.
 //
 // Needs three environment variables (see README): VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY and

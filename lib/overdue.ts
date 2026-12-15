@@ -1,4 +1,4 @@
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 // Overdue flags: work that has waited too long. Computed from what's already saved on each suite,
 // so nothing is written and nothing changes on the board. Shown on the supervisor dashboard.
 import { isGuestTask, type RoomDoc } from "./models";

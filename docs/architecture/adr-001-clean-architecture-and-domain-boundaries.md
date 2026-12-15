@@ -4,7 +4,7 @@
 Accepted
 
 ## Context
-- **Problem**: The ESA Housekeeping platform began as an operations dashboard and rapidly evolved to incorporate keyless digital locks, multi-lingual checklists, real-time sync, and hardware programming. As features expanded, domain entities (`RoomDoc`), infrastructure operations (Redis I/O, Web Bluetooth, Web NFC), and presentation state became tightly coupled.
+- **Problem**: The Housekeeping Ops platform began as an operations dashboard and rapidly evolved to incorporate keyless digital locks, multi-lingual checklists, real-time sync, and hardware programming. As features expanded, domain entities (`RoomDoc`), infrastructure operations (Redis I/O, Web Bluetooth, Web NFC), and presentation state became tightly coupled.
 - **Constraints**:
   - Small engineering team operating with high velocity.
   - Zero downtime requirement across 123 active hotel suites.

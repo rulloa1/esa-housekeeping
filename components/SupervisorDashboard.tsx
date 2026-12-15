@@ -150,7 +150,7 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
     const downloadUrl = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.setAttribute("href", downloadUrl);
-    link.setAttribute("download", `esa-iah-shift-roster-${new Date().toISOString().slice(0, 10)}.csv`);
+    link.setAttribute("download", `demo-iah-shift-roster-${new Date().toISOString().slice(0, 10)}.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -432,7 +432,7 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
           bottom: 24px;
           left: 50%;
           transform: translateX(-50%);
-          background-color: var(--esa-brown);
+          background-color: var(--brand-brown);
           color: #FFFFFF;
           border-radius: 14px;
           padding: 12px 20px;
@@ -531,7 +531,7 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
               position: "fixed",
               top: 24,
               right: 24,
-              backgroundColor: "var(--esa-brown-dark)",
+              backgroundColor: "var(--brand-brown-dark)",
               color: "#FFFFFF",
               padding: "12px 20px",
               borderRadius: "var(--radius-pill)",
@@ -560,8 +560,8 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
             borderRadius: 16,
             overflow: "hidden",
             marginBottom: 18,
-            boxShadow: "0 10px 28px -6px rgba(20, 60, 8, 0.22), 0 4px 10px -2px rgba(0, 0, 0, 0.06)",
-            backgroundImage: `linear-gradient(102deg, rgba(20, 60, 8, 0.90) 0%, rgba(24, 75, 12, 0.72) 42%, rgba(20, 60, 8, 0.22) 78%, rgba(0, 0, 0, 0.05) 100%), url('${BRAND.photos?.hero || "/landing/hero-exterior-2752.jpg"}')`,
+            boxShadow: "0 10px 28px -6px rgba(23, 37, 84, 0.22), 0 4px 10px -2px rgba(0, 0, 0, 0.06)",
+            backgroundImage: `linear-gradient(102deg, rgba(23, 37, 84, 0.90) 0%, rgba(30, 58, 138, 0.72) 42%, rgba(23, 37, 84, 0.22) 78%, rgba(0, 0, 0, 0.05) 100%), url('${BRAND.photos?.hero || "/hotels/demo/hero.jpg"}')`,
             backgroundSize: "cover",
             backgroundPosition: "center 38%",
             color: "#FFFFFF",
@@ -975,8 +975,8 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
                 fontSize: 12,
                 fontWeight: 700,
                 border: "1px solid",
-                borderColor: activeFloor === "all" ? "var(--esa-green)" : "var(--border-default)",
-                backgroundColor: activeFloor === "all" ? "var(--esa-green)" : "var(--bg-muted)",
+                borderColor: activeFloor === "all" ? "var(--brand-green)" : "var(--border-default)",
+                backgroundColor: activeFloor === "all" ? "var(--brand-green)" : "var(--bg-muted)",
                 color: activeFloor === "all" ? "#FFFFFF" : "var(--text-main)",
                 cursor: "pointer",
                 transition: "all 0.15s ease",
@@ -1001,9 +1001,9 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
                     fontSize: 12,
                     fontWeight: 700,
                     border: "1px solid",
-                    borderColor: isActive ? "var(--esa-green)" : "var(--border-default)",
-                    backgroundColor: isActive ? "var(--esa-green-soft)" : "#FFFFFF",
-                    color: isActive ? "var(--esa-green-dark)" : "var(--text-main)",
+                    borderColor: isActive ? "var(--brand-green)" : "var(--border-default)",
+                    backgroundColor: isActive ? "var(--brand-green-soft)" : "#FFFFFF",
+                    color: isActive ? "var(--brand-green-dark)" : "var(--text-main)",
                     cursor: "pointer",
                     transition: "all 0.15s ease",
                   }}
@@ -1018,7 +1018,7 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
                       backgroundColor:
                         fl.percentage >= 80 ? "rgba(16, 185, 129, 0.15)" : fl.percentage >= 50 ? "rgba(245, 158, 11, 0.15)" : "rgba(239, 68, 68, 0.15)",
                       color:
-                        fl.percentage >= 80 ? "var(--esa-green-dark)" : fl.percentage >= 50 ? "#B45309" : "var(--st-dirty)",
+                        fl.percentage >= 80 ? "var(--brand-green-dark)" : fl.percentage >= 50 ? "#B45309" : "var(--st-dirty)",
                     }}
                   >
                     {fl.percentage}% ({fl.clean}/{fl.total})
@@ -1094,7 +1094,7 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
                     border: "none",
                     fontSize: 12,
                     fontWeight: 700,
-                    backgroundColor: viewMode === "table" ? "var(--esa-green)" : "#FFFFFF",
+                    backgroundColor: viewMode === "table" ? "var(--brand-green)" : "#FFFFFF",
                     color: viewMode === "table" ? "#FFFFFF" : "var(--text-muted)",
                     cursor: "pointer",
                     transition: "all 0.15s ease",
@@ -1111,7 +1111,7 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
                     border: "none",
                     fontSize: 12,
                     fontWeight: 700,
-                    backgroundColor: viewMode === "grid" ? "var(--esa-green)" : "#FFFFFF",
+                    backgroundColor: viewMode === "grid" ? "var(--brand-green)" : "#FFFFFF",
                     color: viewMode === "grid" ? "#FFFFFF" : "var(--text-muted)",
                     cursor: "pointer",
                     transition: "all 0.15s ease",
@@ -1174,9 +1174,9 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
                   fontSize: 11,
                   fontWeight: 700,
                   border: "1px solid",
-                  borderColor: activeFilter === f.key ? "var(--esa-green)" : "var(--border-default)",
-                  backgroundColor: activeFilter === f.key ? "var(--esa-green-soft)" : "transparent",
-                  color: activeFilter === f.key ? "var(--esa-green-dark)" : "var(--text-secondary)",
+                  borderColor: activeFilter === f.key ? "var(--brand-green)" : "var(--border-default)",
+                  backgroundColor: activeFilter === f.key ? "var(--brand-green-soft)" : "transparent",
+                  color: activeFilter === f.key ? "var(--brand-green-dark)" : "var(--text-secondary)",
                   cursor: "pointer",
                   whiteSpace: "nowrap",
                   transition: "all 0.15s ease",
@@ -1215,7 +1215,7 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
           {activeFilter !== "ALL" && (
             <button
               onClick={() => setActiveFilter("ALL")}
-              style={{ background: "none", border: "none", color: "var(--esa-green)", fontSize: 13, cursor: "pointer", fontWeight: 600 }}
+              style={{ background: "none", border: "none", color: "var(--brand-green)", fontSize: 13, cursor: "pointer", fontWeight: 600 }}
             >
               Reset Filter
             </button>
@@ -1236,7 +1236,7 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
             <div style={{ overflowX: "auto" }}>
               <table style={{ width: "100%", borderCollapse: "collapse", textAlign: "left", fontSize: 13 }}>
                 <thead>
-                  <tr style={{ backgroundColor: "var(--esa-brown-soft)", borderBottom: "1px solid var(--border-default)" }}>
+                  <tr style={{ backgroundColor: "var(--brand-brown-soft)", borderBottom: "1px solid var(--border-default)" }}>
                     <th style={{ width: 40, padding: "12px 10px", textAlign: "center" }}>
                       <input
                         type="checkbox"
@@ -1247,27 +1247,27 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
                       />
                     </th>
                     <th
-                      style={{ padding: "12px 14px", fontWeight: 700, color: "var(--esa-brown)", cursor: "pointer" }}
+                      style={{ padding: "12px 14px", fontWeight: 700, color: "var(--brand-brown)", cursor: "pointer" }}
                       onClick={() => { setSortField("id"); setSortAsc(!sortAsc); }}
                     >
                       Suite {sortField === "id" && (sortAsc ? "↑" : "↓")}
                     </th>
-                    <th style={{ padding: "12px 14px", fontWeight: 700, color: "var(--esa-brown)" }}>Housekeeper</th>
+                    <th style={{ padding: "12px 14px", fontWeight: 700, color: "var(--brand-brown)" }}>Housekeeper</th>
                     <th
-                      style={{ padding: "12px 14px", fontWeight: 700, color: "var(--esa-brown)", cursor: "pointer" }}
+                      style={{ padding: "12px 14px", fontWeight: 700, color: "var(--brand-brown)", cursor: "pointer" }}
                       onClick={() => { setSortField("status"); setSortAsc(!sortAsc); }}
                     >
                       Status {sortField === "status" && (sortAsc ? "↑" : "↓")}
                     </th>
                     <th
-                      style={{ padding: "12px 14px", fontWeight: 700, color: "var(--esa-brown)", cursor: "pointer" }}
+                      style={{ padding: "12px 14px", fontWeight: 700, color: "var(--brand-brown)", cursor: "pointer" }}
                       onClick={() => { setSortField("priority"); setSortAsc(!sortAsc); }}
                     >
                       Priority {sortField === "priority" && (sortAsc ? "↑" : "↓")}
                     </th>
-                    <th className="dash-col-insp" style={{ padding: "12px 14px", fontWeight: 700, color: "var(--esa-brown)" }}>Inspection</th>
-                    <th className="dash-col-updated" style={{ padding: "12px 14px", fontWeight: 700, color: "var(--esa-brown)", whiteSpace: "nowrap" }}>Updated</th>
-                    <th style={{ padding: "12px 14px", fontWeight: 700, color: "var(--esa-brown)", textAlign: "right" }}>Actions</th>
+                    <th className="dash-col-insp" style={{ padding: "12px 14px", fontWeight: 700, color: "var(--brand-brown)" }}>Inspection</th>
+                    <th className="dash-col-updated" style={{ padding: "12px 14px", fontWeight: 700, color: "var(--brand-brown)", whiteSpace: "nowrap" }}>Updated</th>
+                    <th style={{ padding: "12px 14px", fontWeight: 700, color: "var(--brand-brown)", textAlign: "right" }}>Actions</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -1828,7 +1828,7 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
             <div style={{ fontWeight: 700, fontSize: 13, display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
               <span
                 style={{
-                  backgroundColor: "var(--esa-green)",
+                  backgroundColor: "var(--brand-green)",
                   color: "#FFFFFF",
                   padding: "3px 9px",
                   borderRadius: "var(--radius-pill)",
@@ -1933,7 +1933,7 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
                   borderRadius: 6,
                   fontSize: 12,
                   fontWeight: 700,
-                  backgroundColor: "var(--esa-green)",
+                  backgroundColor: "var(--brand-green)",
                   color: "#FFFFFF",
                   border: "none",
                   cursor: isSubmittingBatch ? "not-allowed" : "pointer",
@@ -2033,7 +2033,7 @@ export function SupervisorDashboard({ initialDocs, initialVersion, currentRole }
             position: "fixed",
             bottom: 24,
             right: 24,
-            backgroundColor: "var(--esa-brown)",
+            backgroundColor: "var(--brand-brown)",
             color: "#FFFFFF",
             padding: "12px 20px",
             borderRadius: 10,

@@ -1,4 +1,4 @@
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 // Shift handover log: the parts the browser also needs. Server code is in lib/handover.ts.
 export const TOPICS = ["Front desk", "Housekeeping", "Maintenance", "Guests", "Other"] as const;
 export type Topic = (typeof TOPICS)[number];

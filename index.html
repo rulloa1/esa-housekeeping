@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Housekeeping — Extended Stay America</title>
+  <title>Housekeeping — Demo Suites</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --esa-navy: #1B3A5F;
-      --esa-navy-dark: #132A45;
-      --esa-navy-light: #2563EB;
-      --esa-amber: #E8912D;
-      --esa-amber-light: #F5A84A;
+      --brand-navy: #1B3A5F;
+      --brand-navy-dark: #132A45;
+      --brand-navy-light: #2563EB;
+      --brand-amber: #E8912D;
+      --brand-amber-light: #F5A84A;
       --surface: #F8FAFC;
       --surface-raised: #FFFFFF;
       --card: #FFFFFF;
@@ -54,8 +54,8 @@
 
     /* Dark Mode Theme */
     :root[data-theme="dark"] {
-      --esa-navy: #3B82F6;
-      --esa-navy-dark: #1E3A8A;
+      --brand-navy: #3B82F6;
+      --brand-navy-dark: #1E3A8A;
       --surface: #0F172A;
       --surface-raised: #1E293B;
       --card: #1E293B;
@@ -89,8 +89,8 @@
 
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]):not([data-theme="dark"]) {
-        --esa-navy: #3B82F6;
-        --esa-navy-dark: #1E3A8A;
+        --brand-navy: #3B82F6;
+        --brand-navy-dark: #1E3A8A;
         --surface: #0F172A;
         --surface-raised: #1E293B;
         --card: #1E293B;
@@ -180,7 +180,7 @@
     .brand-icon {
       width: 26px;
       height: 26px;
-      background: var(--esa-amber);
+      background: var(--brand-amber);
       border-radius: var(--radius-sm);
       display: flex;
       align-items: center;
@@ -229,7 +229,7 @@
     }
 
     .floor-select:focus-visible {
-      outline: 2px solid var(--esa-amber);
+      outline: 2px solid var(--brand-amber);
       outline-offset: 2px;
     }
 
@@ -273,7 +273,7 @@
     }
 
     .theme-toggle:focus-visible {
-      outline: 2px solid var(--esa-amber);
+      outline: 2px solid var(--brand-amber);
       outline-offset: 2px;
     }
 
@@ -325,19 +325,19 @@
     }
 
     .stat-filter:focus-visible {
-      outline: 2px solid var(--esa-navy);
+      outline: 2px solid var(--brand-navy);
       outline-offset: 2px;
     }
 
     .stat-filter.active {
       background: var(--card);
-      border-color: var(--esa-navy);
+      border-color: var(--brand-navy);
       color: var(--text);
       box-shadow: var(--shadow-sm);
     }
 
     :root[data-theme="dark"] .stat-filter.active {
-      border-color: var(--esa-navy-light);
+      border-color: var(--brand-navy-light);
       background: rgba(59, 130, 246, 0.15);
     }
 
@@ -349,7 +349,7 @@
     }
 
     .stat-dot.due {
-      background: var(--esa-amber);
+      background: var(--brand-amber);
       animation: pulse-ring 2s infinite ease-out;
     }
     .stat-dot.done { background: var(--success); }
@@ -446,7 +446,7 @@
     }
 
     .btn-reset-filter:hover {
-      border-color: var(--esa-navy);
+      border-color: var(--brand-navy);
       background: var(--surface);
     }
 
@@ -477,18 +477,18 @@
     }
 
     .room-tile:hover {
-      border-color: var(--esa-navy);
+      border-color: var(--brand-navy);
       box-shadow: var(--shadow-md);
       transform: translateY(-2px);
     }
 
     .room-tile:focus-visible {
-      outline: 2px solid var(--esa-navy);
+      outline: 2px solid var(--brand-navy);
       outline-offset: 2px;
     }
 
     .room-tile.status-due {
-      border-color: var(--esa-amber);
+      border-color: var(--brand-amber);
       background: linear-gradient(135deg, rgba(232, 145, 45, 0.08) 0%, var(--card) 100%);
     }
 
@@ -503,7 +503,7 @@
     }
 
     .room-tile.status-checkout {
-      border-color: var(--esa-navy);
+      border-color: var(--brand-navy);
       background: linear-gradient(135deg, rgba(27, 58, 95, 0.09) 0%, var(--card) 100%);
     }
 
@@ -514,10 +514,10 @@
       line-height: 1;
     }
 
-    .status-due .tile-room-number { color: var(--esa-amber); }
+    .status-due .tile-room-number { color: var(--brand-amber); }
     .status-done .tile-room-number { color: var(--success); }
     .status-declined .tile-room-number { color: var(--declined); }
-    .status-checkout .tile-room-number { color: var(--esa-navy); }
+    .status-checkout .tile-room-number { color: var(--brand-navy); }
 
     .tile-badge {
       font-size: 0.625rem;
@@ -548,7 +548,7 @@
       width: 8px;
       height: 8px;
       border-radius: 50%;
-      background: var(--esa-amber);
+      background: var(--brand-amber);
       animation: pulse-ring 2.5s infinite ease-out;
     }
 
@@ -573,17 +573,17 @@
     }
 
     .room-card:hover {
-      border-color: var(--esa-navy);
+      border-color: var(--brand-navy);
       box-shadow: var(--shadow-md);
     }
 
     .room-card:focus-visible {
-      outline: 2px solid var(--esa-navy);
+      outline: 2px solid var(--brand-navy);
       outline-offset: 2px;
     }
 
     .room-card.expanded {
-      border-color: var(--esa-navy);
+      border-color: var(--brand-navy);
       box-shadow: var(--shadow-lg);
     }
 
@@ -603,13 +603,13 @@
     }
 
     .status-indicator.due {
-      background: var(--esa-amber);
+      background: var(--brand-amber);
       animation: pulse-ring 1.8s infinite ease-out;
     }
     .status-indicator.done { background: var(--success); }
     .status-indicator.declined { background: var(--declined); }
     .status-indicator.checkout {
-      background: var(--esa-navy);
+      background: var(--brand-navy);
       box-shadow: 0 0 0 3px rgba(27, 58, 95, 0.18);
     }
 
@@ -677,7 +677,7 @@
     .room-card.expanded .chevron {
       transform: rotate(180deg);
       opacity: 1;
-      color: var(--esa-navy);
+      color: var(--brand-navy);
     }
 
     .room-actions {
@@ -716,7 +716,7 @@
     }
 
     .action-btn:active { transform: scale(0.97); }
-    .action-btn:focus-visible { outline: 2px solid var(--esa-navy); outline-offset: 2px; }
+    .action-btn:focus-visible { outline: 2px solid var(--brand-navy); outline-offset: 2px; }
 
     .action-btn.primary {
       background: linear-gradient(135deg, var(--success) 0%, #047857 100%);
@@ -848,7 +848,7 @@
     }
 
     .modal-close:focus-visible {
-      outline: 2px solid var(--esa-navy);
+      outline: 2px solid var(--brand-navy);
       outline-offset: 2px;
     }
 
@@ -963,10 +963,10 @@
     }
 
     .nav-item:hover { color: var(--text); }
-    .nav-item.active { color: var(--esa-navy); }
+    .nav-item.active { color: var(--brand-navy); }
 
     :root[data-theme="dark"] .nav-item.active {
-      color: var(--esa-navy-light);
+      color: var(--brand-navy-light);
     }
 
     .nav-item.active::after {
@@ -1059,8 +1059,8 @@
   <header class="header">
     <div class="header-left">
       <div class="brand-group">
-        <div class="brand-icon" aria-hidden="true">ESA</div>
-        <span class="logo">Extended Stay America</span>
+        <div class="brand-icon" aria-hidden="true">HK</div>
+        <span class="logo">Demo Suites</span>
       </div>
       <div class="floor-select-wrap">
         <select class="floor-select" id="floor-select" aria-label="Select hotel floor">
@@ -1678,7 +1678,7 @@
         document.documentElement.setAttribute('data-theme', 'light');
         themeIcon.innerHTML = '<path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>';
       }
-      localStorage.setItem('esa-theme', theme);
+      localStorage.setItem('hk-theme', theme);
     }
 
     themeToggle.addEventListener('click', () => {
@@ -1688,7 +1688,7 @@
       applyTheme(nextTheme);
     });
 
-    const savedTheme = localStorage.getItem('esa-theme');
+    const savedTheme = localStorage.getItem('hk-theme');
     if (savedTheme) {
       applyTheme(savedTheme);
     } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {

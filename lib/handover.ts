@@ -1,4 +1,4 @@
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 // Shift handover log ("pass-down log"): short notes one shift leaves for the next. One Redis hash,
 // hk:handover (note id -> JSON). Notes older than KEEP_DAYS are dropped when a new note is added.
 // Guest names, phone numbers and card details don't belong here; the page says so.

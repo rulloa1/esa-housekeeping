@@ -40,7 +40,7 @@ export default async function GuestIndexPage() {
           <div style={{ display: "inline-block", marginBottom: 12 }}>
             <BrandLogo height={42} />
           </div>
-          <div style={{ fontSize: 11, fontWeight: 700, color: "var(--esa-green)", letterSpacing: "1px", textTransform: "uppercase" }}>
+          <div style={{ fontSize: 11, fontWeight: 700, color: "var(--brand-green)", letterSpacing: "1px", textTransform: "uppercase" }}>
             {BRAND.location} · {BRAND.address}
           </div>
           <h1 style={{ margin: "6px 0", fontSize: 24, fontWeight: 800, color: "var(--text-main)" }}>
@@ -129,7 +129,7 @@ export default async function GuestIndexPage() {
           }}
         >
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 14 }}>
-            <h2 style={{ margin: 0, fontSize: 16, fontWeight: 800, color: "var(--esa-brown)" }}>
+            <h2 style={{ margin: 0, fontSize: 16, fontWeight: 800, color: "var(--brand-brown)" }}>
               {lang === "es" ? "Elige tu Suite" : "Select Your Suite"}
             </h2>
             <span style={{ fontSize: 12, color: "var(--text-muted)" }}>
@@ -167,7 +167,7 @@ export default async function GuestIndexPage() {
                 <span style={{ fontSize: 11, fontWeight: 600, color: "var(--text-muted)", textTransform: "uppercase" }}>
                   Floor {suite[0]}
                 </span>
-                <span style={{ fontSize: 17, fontWeight: 800, color: "var(--esa-green-dark)" }}>
+                <span style={{ fontSize: 17, fontWeight: 800, color: "var(--brand-green-dark)" }}>
                   {suite}
                 </span>
               </Link>

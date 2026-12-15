@@ -577,7 +577,7 @@ function NotificationCard({
         }}
       >
         <span>By: {item.by}</span>
-        <span style={{ color: "var(--esa-green)", fontWeight: 600 }}>View suite →</span>
+        <span style={{ color: "var(--brand-green)", fontWeight: 600 }}>View suite →</span>
       </div>
     </div>
   );

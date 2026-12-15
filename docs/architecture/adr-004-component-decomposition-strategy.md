@@ -5,7 +5,7 @@ Accepted
 
 ## Context
 - **Problem**: 
-  The primary user-facing components in `esa-housekeeping` grew rapidly during operational feature expansion:
+  The primary user-facing components in `housekeeping-ops` grew rapidly during operational feature expansion:
   - `components/SupervisorDashboard.tsx` (~2,034 lines): Contains filter logic, metrics calculations, real-time polling, audio chime playback, modal state management, room card rendering, and batch broadcast actions in a single file.
   - `components/LockProgrammerStation.tsx` (~1,249 lines): Combines BLE discovery, serial port management, iOS OTA bridge detection, keycard sector encoding, 123-room matrix rendering, and Onity hardware wiring documentation.
   This exceeds the software architecture budget (<200 lines per file, <80 lines per React component), elevates cognitive load, increases risk of merge conflicts, and makes isolated component unit testing difficult.

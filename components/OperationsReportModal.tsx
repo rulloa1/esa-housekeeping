@@ -127,7 +127,7 @@ export function OperationsReportModal({ rooms, onClose }: OperationsReportModalP
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.setAttribute("download", `esa-housekeeping-report-${new Date().toISOString().slice(0, 10)}.csv`);
+    link.setAttribute("download", `housekeeping-report-${new Date().toISOString().slice(0, 10)}.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -178,7 +178,7 @@ export function OperationsReportModal({ rooms, onClose }: OperationsReportModalP
           }}
         >
           <div>
-            <div style={{ fontSize: 11, fontWeight: 700, color: "var(--esa-green)", textTransform: "uppercase" }}>
+            <div style={{ fontSize: 11, fontWeight: 700, color: "var(--brand-green)", textTransform: "uppercase" }}>
               {BRAND.name} · {BRAND.location}
             </div>
             <h2 id="operations-report-title" style={{ margin: "2px 0 0", fontSize: 20, fontWeight: 800, color: "var(--text-main)", display: "flex", alignItems: "center", gap: 8 }}>
@@ -197,7 +197,7 @@ export function OperationsReportModal({ rooms, onClose }: OperationsReportModalP
               style={{
                 padding: "8px 14px",
                 borderRadius: 8,
-                backgroundColor: "var(--esa-green)",
+                backgroundColor: "var(--brand-green)",
                 color: "#FFFFFF",
                 border: "none",
                 fontSize: 13,
@@ -222,8 +222,8 @@ export function OperationsReportModal({ rooms, onClose }: OperationsReportModalP
               style={{
                 padding: "8px 14px",
                 borderRadius: 8,
-                backgroundColor: "var(--esa-brown-soft)",
-                color: "var(--esa-brown)",
+                backgroundColor: "var(--brand-brown-soft)",
+                color: "var(--brand-brown)",
                 border: "1px solid var(--border-default)",
                 fontSize: 13,
                 fontWeight: 700,
@@ -299,11 +299,11 @@ export function OperationsReportModal({ rooms, onClose }: OperationsReportModalP
             <div style={{ border: "1px solid var(--border-default)", borderRadius: 8, overflow: "hidden" }}>
               <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 13, textAlign: "left" }}>
                 <thead>
-                  <tr style={{ backgroundColor: "var(--esa-brown-soft)", borderBottom: "1px solid var(--border-default)" }}>
-                    <th style={{ padding: "10px 14px", fontWeight: 700, color: "var(--esa-brown)" }}>Housekeeper</th>
-                    <th style={{ padding: "10px 14px", fontWeight: 700, color: "var(--esa-brown)" }}>Assigned Suites</th>
-                    <th style={{ padding: "10px 14px", fontWeight: 700, color: "var(--esa-brown)" }}>Cleaned & Approved</th>
-                    <th style={{ padding: "10px 14px", fontWeight: 700, color: "var(--esa-brown)" }}>Inspection Pass %</th>
+                  <tr style={{ backgroundColor: "var(--brand-brown-soft)", borderBottom: "1px solid var(--border-default)" }}>
+                    <th style={{ padding: "10px 14px", fontWeight: 700, color: "var(--brand-brown)" }}>Housekeeper</th>
+                    <th style={{ padding: "10px 14px", fontWeight: 700, color: "var(--brand-brown)" }}>Assigned Suites</th>
+                    <th style={{ padding: "10px 14px", fontWeight: 700, color: "var(--brand-brown)" }}>Cleaned & Approved</th>
+                    <th style={{ padding: "10px 14px", fontWeight: 700, color: "var(--brand-brown)" }}>Inspection Pass %</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -442,7 +442,7 @@ export function OperationsReportModal({ rooms, onClose }: OperationsReportModalP
             style={{
               padding: "8px 18px",
               borderRadius: 8,
-              backgroundColor: "var(--esa-brown)",
+              backgroundColor: "var(--brand-brown)",
               color: "#FFFFFF",
               border: "none",
               fontSize: 13,

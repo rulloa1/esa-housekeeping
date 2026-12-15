@@ -1,4 +1,4 @@
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 // New-day reset, run once each morning by the daily cron right after it saves the day's snapshot.
 // It only clears yesterday's front-desk flags; it never changes a suite that still needs work, and
 // it leaves the 3D board's own daily fields (tasks, lastFull, DND) alone.

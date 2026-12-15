@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 
-// Hotel photos for page banners (1600px crops of Rory's photos in public/banners/).
+// Hotel photos for page banners (1600px crops in public/banners/; "exterior" is a plain backdrop).
 export const BANNERS = {
-  exterior: "/banners/exterior.jpg",
+  exterior: "/hotels/demo/hero.jpg",
   lobby: "/banners/lobby.jpg",
   suiteKing: "/banners/suite-king.jpg",
   kitchen: "/banners/kitchen.jpg",

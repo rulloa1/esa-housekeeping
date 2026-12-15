@@ -5,7 +5,7 @@ import { resetToDefault } from "@/lib/store";
 
 export async function GET() {
   const cookieStore = await cookies();
-  const presetId = cookieStore.get("hotel_preset")?.value || "esa";
+  const presetId = cookieStore.get("hotel_preset")?.value || "demo";
   const current = getHotelConfig(presetId);
   return NextResponse.json({
     active: current,

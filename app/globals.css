@@ -1,4 +1,4 @@
-/* Extended Stay America Suites — Houston IAH Airport
+/* Demo Suites — Houston IAH Airport
    Design System & Operational Tokens (UI/UX Pro Max Edition) */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Karla:wght@400;500;600;700;800&family=Playfair+Display+SC:wght@700&display=swap');
 
@@ -22,14 +22,14 @@
   --color-ring: #1E3A8A;
 
   /* Legacy & Brand Compatibility Tokens */
-  --esa-green: #1E3A8A;
-  --esa-green-dark: #172554;
-  --esa-green-soft: #EFF6FF;
-  --esa-green-hover: #1D4ED8;
-  --esa-brown: #334155;
-  --esa-brown-dark: #1E293B;
-  --esa-brown-soft: #F1F5F9;
-  --esa-amber: #A16207;
+  --brand-green: #1E3A8A;
+  --brand-green-dark: #172554;
+  --brand-green-soft: #EFF6FF;
+  --brand-green-hover: #1D4ED8;
+  --brand-brown: #334155;
+  --brand-brown-dark: #1E293B;
+  --brand-brown-soft: #F1F5F9;
+  --brand-amber: #A16207;
 
   /* Surfaces & Backgrounds */
   --bg-page: #F8FAFC;
@@ -130,7 +130,7 @@ html, body {
 }
 
 a {
-  color: var(--esa-green);
+  color: var(--brand-green);
   text-decoration: none;
 }
 
@@ -211,7 +211,7 @@ input, select, textarea {
 
 /* ── Photo page banner (components/PageBanner.tsx) ── */
 .page-banner {
-  --page-banner-shade: linear-gradient(100deg, rgba(20, 60, 8, 0.92) 0%, rgba(20, 60, 8, 0.7) 45%, rgba(20, 60, 8, 0.12) 80%, rgba(20, 60, 8, 0) 100%);
+  --page-banner-shade: linear-gradient(100deg, rgba(23, 37, 84, 0.92) 0%, rgba(23, 37, 84, 0.7) 45%, rgba(23, 37, 84, 0.12) 80%, rgba(23, 37, 84, 0) 100%);
   position: relative;
   display: flex;
   flex-direction: column;
@@ -223,10 +223,10 @@ input, select, textarea {
   border-radius: 16px;
   overflow: hidden;
   color: #fff;
-  background-color: #145e00;
+  background-color: #172554;
   background-size: cover, cover;
   background-repeat: no-repeat;
-  box-shadow: 0 6px 18px rgba(72, 55, 41, 0.14);
+  box-shadow: 0 6px 18px rgba(30,41,59, 0.14);
 }
 .page-banner--compact { min-height: 150px; }
 .page-banner__text { max-width: 560px; }

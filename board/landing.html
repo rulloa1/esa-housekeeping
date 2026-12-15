@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ESA Houston IAH Airport</title>
-<meta name="description" content="Extended Stay America Suites, Houston IAH Airport. Suites with in-suite kitchens, free grab-and-go breakfast, seasonal outdoor pool. 1500 N Sam Houston Pkwy E, Houston, TX 77032.">
+<title>Demo Suites · Houston IAH Airport</title>
+<meta name="description" content="Demo Suites, a fictional hotel used to demo a housekeeping operations app. Suites with in-suite kitchens, free grab-and-go breakfast, seasonal outdoor pool.">
 <link rel="stylesheet" href="/landing/brand.css">
 <link rel="icon" href="/icon.png" type="image/png"><link rel="apple-touch-icon" href="/apple-icon.png">
-<meta name="theme-color" content="#338802">
+<meta name="theme-color" content="#1E3A8A">
 <style>
   * { box-sizing: border-box; }
   html, body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); }
@@ -17,7 +17,7 @@
 
   /* hero */
   .hero { position: relative; min-height: min(92vh, 860px); display: flex; align-items: flex-end;
-    background: #2b2119 url(/landing/hero-exterior-2752.jpg) 70% 40% / cover no-repeat; overflow: hidden; }
+    background: #1d3c5e url(/hotels/demo/hero.jpg) 50% 50% / cover no-repeat; overflow: hidden; }
   .hero::after { content: ""; position: absolute; inset: 0;
     background: linear-gradient(180deg, rgba(20,14,10,.15) 0%, rgba(20,14,10,0) 35%, rgba(20,14,10,.72) 100%); }
   .hero-inner { position: relative; z-index: 1; width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 16px 56px; color: #fff; }
@@ -29,7 +29,7 @@
   .ctas { display: flex; flex-wrap: wrap; gap: 12px; }
   .btn { display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 22px; border-radius: 0;
     font-weight: bold; font-size: 17px; text-decoration: none; }
-  .btn-primary { background: var(--esa-green); color: #fff; box-shadow: 0 10px 24px -10px rgba(51,136,2,.8); }
+  .btn-primary { background: var(--brand-green); color: #fff; box-shadow: 0 10px 24px -10px rgba(30,58,138,.8); }
   .btn-glass { background: rgba(255,255,255,.16); color: #fff; border: 1px solid rgba(255,255,255,.5); backdrop-filter: blur(10px); }
 
   /* glass fact bar overlapping hero */
@@ -48,7 +48,7 @@
   .amenities { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
   .amenity { background: var(--card); border: 1px solid var(--card-border); border-radius: var(--radius); padding: 20px;
     box-shadow: var(--shadow); }
-  .amenity svg { width: 34px; height: 34px; color: var(--esa-green); margin-bottom: 12px; }
+  .amenity svg { width: 34px; height: 34px; color: var(--brand-green); margin-bottom: 12px; }
   .amenity b { display: block; font-size: 17px; margin-bottom: 4px; }
   .amenity span { color: var(--muted); font-size: 14px; line-height: 1.4; }
 
@@ -60,15 +60,15 @@
   .feature .cap { padding: 20px 22px 24px; }
   .feature .cap b { font-size: 21px; display: block; margin-bottom: 6px; }
   .feature .cap span { color: var(--muted); line-height: 1.5; }
-  .tag { position: absolute; top: 14px; left: 14px; background: rgba(255,255,255,.9); color: var(--esa-brown);
+  .tag { position: absolute; top: 14px; left: 14px; background: rgba(255,255,255,.9); color: var(--brand-brown);
     font-size: 12px; padding: 5px 10px; border-radius: 999px; }
 
   .visit { display: grid; grid-template-columns: 1.1fr .9fr; gap: 22px; align-items: stretch; }
-  .visit-photo { border-radius: 24px; min-height: 320px; background: url(/landing/hero-16x9-1920.jpg) 72% 50% / cover; box-shadow: var(--shadow); }
-  .visit-card { background: var(--esa-brown); color: #fff; border-radius: 24px; padding: 30px; display: flex; flex-direction: column; gap: 18px; }
+  .visit-photo { border-radius: 24px; min-height: 320px; background: url(/landing/lobby-1982.jpg) 50% 50% / cover; box-shadow: var(--shadow); }
+  .visit-card { background: var(--brand-brown); color: #fff; border-radius: 24px; padding: 30px; display: flex; flex-direction: column; gap: 18px; }
   .visit-card h3 { margin: 0; font-size: 24px; }
   .visit-card p { margin: 0; line-height: 1.55; opacity: .92; }
-  .visit-card a.phone { font-size: 28px; font-weight: bold; text-decoration: none; color: #b8e08f; }
+  .visit-card a.phone { font-size: 28px; font-weight: bold; text-decoration: none; color: #BFDBFE; }
 
   .mockup-note { position: relative; z-index: 5; background: #fff7e6; color: #5c4400; border-bottom: 1px solid #f0d9a8; font-size: 13px; line-height: 1.4; padding: 8px 16px; text-align: center; }
   .mockup-note a { color: inherit; }
@@ -82,26 +82,25 @@
     .amenities { grid-template-columns: 1fr 1fr; }
     .features, .visit { grid-template-columns: 1fr; }
   }
-  @media (max-width: 520px) { .hero { background-image: url(/landing/hero-portrait-1080x1350.jpg); background-position: 50% 30%; } }
+  @media (max-width: 520px) { .hero { background-image: url(/hotels/demo/hero-portrait.jpg); background-position: 50% 30%; } }
 </style>
 </head>
 <body>
-<div class="mockup-note" role="note"><b>Concept mock-up.</b> An independent prototype by <a href="https://theroyeffect.com">theroyeffect.com</a>. Not an official Extended Stay America or J&amp;P Asset Management website. Names, logos and photos are for illustration only.</div>
+<div class="mockup-note" role="note"><b>Concept mock-up.</b> An independent prototype by <a href="https://theroyeffect.com">theroyeffect.com</a>. Demo Suites is a fictional hotel. Not affiliated with any hotel brand or operator.</div>
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="logo-chip"><img src="/landing/esa-logo.png" alt="Extended Stay America Suites"></div>
+    <div class="logo-chip"><img src="/landing/logo.svg" alt="Demo Suites"></div>
     <h1>Settle in, minutes from IAH.</h1>
     <p class="lede">Spacious suites with in-suite kitchens, free grab-and-go breakfast and a seasonal outdoor pool, right on Beltway 8 north of Houston.</p>
     <div class="ctas">
-      <a class="btn btn-primary" href="tel:+12819873900">Call 281-987-3900</a>
-      <a class="btn btn-glass" href="https://www.extendedstayamerica.com/hotels/tx/houston/iah-airport">Book online</a>
+      <a class="btn btn-primary" href="/login">Staff sign in</a>
     </div>
   </div>
 </header>
 
 <div class="facts"><div class="facts-card">
-  <div class="fact"><small>Address</small><strong>1500 N Sam Houston Pkwy E</strong></div>
+  <div class="fact"><small>Address</small><strong>100 Demo Way</strong></div>
   <div class="fact"><small>City</small><strong>Houston, TX 77032</strong></div>
   <div class="fact"><small>Check-in</small><strong>3:00 PM</strong></div>
   <div class="fact"><small>Check-out</small><strong>11:00 AM</strong></div>
@@ -149,20 +148,17 @@
 
 <section>
   <div class="visit">
-    <div class="visit-photo" role="img" aria-label="Hotel front entrance"></div>
+    <div class="visit-photo" role="img" aria-label="Hotel lobby"></div>
     <div class="visit-card">
       <h3>Find us</h3>
-      <p>Extended Stay America Suites<br>Houston, IAH Airport<br>1500 N Sam Houston Pkwy E<br>Houston, TX 77032</p>
-      <a class="phone" href="tel:+12819873900">281-987-3900</a>
-      <div class="ctas">
-        <a class="btn btn-primary" href="https://maps.google.com/?q=1500+N+Sam+Houston+Pkwy+E,+Houston,+TX+77032">Directions</a>
-      </div>
+      <p>Demo Suites<br>Houston, IAH Airport<br>100 Demo Way<br>Houston, TX 77032</p>
+      <p>A sample property for the demo. The address is a placeholder.</p>
     </div>
   </div>
 </section>
 
 <footer>
-  <span>Concept mock-up © 2026 <a href="https://theroyeffect.com">theroyeffect.com</a>. Not affiliated with or endorsed by Extended Stay America or J&amp;P Asset Management. Amenities and hours may change; call the hotel to confirm.</span>
+  <span>Concept mock-up © 2026 <a href="https://theroyeffect.com">theroyeffect.com</a>. Demo Suites is a fictional hotel; not affiliated with or endorsed by any hotel brand or operator.</span>
   <span>Check-in 3:00 PM · Check-out 11:00 AM · <a href="/login">Staff sign in</a></span>
 </footer>
 </body>

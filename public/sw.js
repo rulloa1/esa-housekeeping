@@ -1,10 +1,10 @@
-// ESA Housekeeping service worker: shows lock-screen notifications sent by the server
+// Housekeeping Ops service worker: shows lock-screen notifications sent by the server
 // (lib/push.ts) and opens the right page when one is tapped. No offline caching.
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => e.waitUntil(self.clients.claim()));
 
 self.addEventListener("push", (event) => {
-  let msg = { title: "ESA Housekeeping", body: "", url: "/my-rooms" };
+  let msg = { title: "Housekeeping Ops", body: "", url: "/my-rooms" };
   try { msg = { ...msg, ...event.data.json() }; } catch {}
   event.waitUntil(
     self.registration.showNotification(msg.title, {

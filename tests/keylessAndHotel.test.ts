@@ -90,7 +90,7 @@ describe("Digital Key & Keyless Entry Verification", () => {
 
 describe("Universal Hotel Configuration & Brand Presets", () => {
   it("includes all standard white-label hotel presets", () => {
-    expect(HOTEL_PRESETS.esa).toBeDefined();
+    expect(HOTEL_PRESETS.demo).toBeDefined();
     expect(HOTEL_PRESETS.hilton).toBeDefined();
     expect(HOTEL_PRESETS.marriott).toBeDefined();
     expect(HOTEL_PRESETS.hyatt).toBeDefined();
@@ -98,10 +98,10 @@ describe("Universal Hotel Configuration & Brand Presets", () => {
     expect(HOTEL_PRESETS.custom).toBeDefined();
   });
 
-  it("loads default ESA configuration with correct layout and themes", () => {
-    const config = getHotelConfig("esa");
-    expect(config.id).toBe("esa");
-    expect(config.name).toBe("Extended Stay America Suites");
+  it("loads default demo configuration with correct layout and themes", () => {
+    const config = getHotelConfig("demo");
+    expect(config.id).toBe("demo");
+    expect(config.name).toBe("Demo Suites");
     expect(config.theme.primary).toBe("#1E3A8A");
     expect(config.propertyLayout.floors).toBe(3);
     expect(config.propertyLayout.roomsPerFloor).toBe(41);
@@ -118,8 +118,8 @@ describe("Universal Hotel Configuration & Brand Presets", () => {
     expect(boutique.propertyLayout.floors).toBe(3);
   });
 
-  it("gracefully falls back to ESA preset when unknown id provided", () => {
+  it("gracefully falls back to the demo preset when unknown id provided", () => {
     const fallback = getHotelConfig("unknown-hotel-id");
-    expect(fallback.id).toBe("esa");
+    expect(fallback.id).toBe("demo");
   });
 });

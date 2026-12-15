@@ -1,7 +1,7 @@
 // The app's top menu (components/NavigationHeader.tsx) as plain HTML, for the /housekeeping board.
 // The board is a static page, so the React header can't render there; this copies its markup,
 // sizes, colours and breakpoints so the board's menu looks and behaves the same:
-//   - desktop: logo · "Houston IAH / Housekeeping" · five links (active one in ESA green) · role badge · Sign out
+//   - desktop: logo · "Houston IAH / Housekeeping" · five links (active one in the brand colour) · role badge · Sign out
 //   - iPad landscape (901–1279px): emoji hidden, links tightened
 //   - ≤900px: links move to a scrolling pill row, and the ☰ button opens the full-width menu
 // z-index stays under the board's suite sheet (scrim 10, sheet 11) so the sheet's close button

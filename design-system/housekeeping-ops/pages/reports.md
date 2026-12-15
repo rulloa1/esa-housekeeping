@@ -1,6 +1,6 @@
 # Reports Page Overrides
 
-> **PROJECT:** esa-housekeeping
+> **PROJECT:** housekeeping-ops
 > **Generated:** 2026-10-13 15:50:22
 > **Page Type:** Dashboard / Data View
 

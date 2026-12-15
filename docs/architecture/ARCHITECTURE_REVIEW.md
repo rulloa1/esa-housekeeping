@@ -1,4 +1,4 @@
-# Software Architecture Review: Extended Stay America Suites (Houston IAH)
+# Software Architecture Review: Demo Suites (Houston IAH)
 
 **Date**: October 14, 2026  
 **Scope**: Full Stack Hospitality Operations, Real-Time Housekeeping, Keyless Entry & Lock Telemetry  
@@ -8,7 +8,7 @@
 
 ## 1. Executive Summary
 
-This architecture review evaluates the **ESA Housekeeping** platform against enterprise Clean Architecture and Domain-Driven Design (DDD) principles. The platform serves three operational cohorts:
+This architecture review evaluates the **Housekeeping Ops** platform against enterprise Clean Architecture and Domain-Driven Design (DDD) principles. The platform serves three operational cohorts:
 1. **Frontline Housekeeping Attendants**: Mobile-first rapid room turnover, multi-lingual checklists, and live tap-to-save sync.
 2. **Operations Supervisors & Managers**: 3D interactive building twin, shift analytics, inspection quality scores, and real-time welfare alerts.
 3. **Engineering & Security Staff**: Electronic door lock provisioning, RTC clock sync, battery telemetry, and keyless mobile entry.

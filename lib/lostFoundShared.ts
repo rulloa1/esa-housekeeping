@@ -1,4 +1,4 @@
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 // Lost & found: the parts the browser also needs (types, places, hold period). Server code is in
 // lib/lostFound.ts.
 export const HOLD_DAYS = 90; // usual hold before an unclaimed item may be disposed of or donated

@@ -1,4 +1,4 @@
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 // Photos attached to maintenance tickets, failed inspections and lost & found items.
 //
 // The phone shrinks each photo before sending it (components/PhotoPicker.tsx), so one photo is
