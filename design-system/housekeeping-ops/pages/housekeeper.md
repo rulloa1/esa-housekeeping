@@ -1,6 +1,6 @@
 # Housekeeper Page Overrides
 
-> **PROJECT:** esa-housekeeping
+> **PROJECT:** housekeeping-ops
 > **Generated:** 2026-10-13 15:49:58
 > **Page Type:** Search Results
 

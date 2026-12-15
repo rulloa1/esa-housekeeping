@@ -6,7 +6,7 @@
 
 ---
 
-**Project:** esa-housekeeping
+**Project:** housekeeping-ops
 **Generated:** 2026-10-13 01:18:22
 **Category:** Hotel/Hospitality
 **Design Dials:** Motion 3/10 (Subtle) | Density 8/10 (Dense / Dashboard)

@@ -1,7 +1,7 @@
-# Extended Stay America Suites — Housekeeping Operations Platform
+# Demo Suites — Housekeeping Operations Platform
 ### Property: Houston IAH Airport (96 Suites across Floors 1–3)
 
-A hospitality operations and housekeeping management platform for Extended Stay America Suites — Houston IAH Airport, built with Next.js 16, TypeScript, React 19, and Tailwind-free vanilla CSS design tokens.
+A hospitality operations and housekeeping management platform for Demo Suites — Houston IAH Airport, built with Next.js 16, TypeScript, React 19, and Tailwind-free vanilla CSS design tokens.
 
 ---
 
@@ -185,7 +185,7 @@ This project is fully modularized as a **Universal Hotel Template**. Any hotel b
 
 ### 1. Instant Live Switching (In-App)
 In the navigation header on any page, click the **`🏨 [Property Name] ▼`** dropdown button to open the **Hotel Property Switcher**. You can instantly toggle between built-in presets:
-- **Extended Stay America Suites** (Navy & Warm Gold)
+- **Demo Suites** (Navy & Warm Gold)
 - **Hilton Garden Inn** (Regal Navy & Champagne Gold)
 - **Marriott Courtyard** (Burgundy & Bronze)
 - **Hyatt Place** (Slate Charcoal & Electric Blue)
@@ -195,7 +195,7 @@ In the navigation header on any page, click the **`🏨 [Property Name] ▼`** d
 ### 2. Setting Default Hotel via Environment Variables
 To set a property permanently in `.env.local` without touching code:
 ```env
-# Choose any preset: esa | hilton | marriott | hyatt | boutique | custom
+# Choose any preset: demo | hilton | marriott | hyatt | boutique | custom
 HOTEL_PRESET=hilton
 ```
 
@@ -217,6 +217,6 @@ NEXT_PUBLIC_HOTEL_HAS_BALCONIES=true
 ```
 
 ### 4. Code Configuration (`hotel.config.ts`)
-All presets, room layout schemas, branding tokens, and operational checklist flags are defined in [`hotel.config.ts`](file:///c:/Users/roryulloa/esa-housekeeping/hotel.config.ts). Custom properties can easily add additional presets or customize existing ones directly.
+All presets, room layout schemas, branding tokens, and operational checklist flags are defined in [`hotel.config.ts`](hotel.config.ts). Custom properties can easily add additional presets or customize existing ones directly.
 
 

@@ -287,7 +287,7 @@ export function NavigationHeader({ currentRole }: HeaderProps) {
             <BrandLogo height={32} />
           </Link>
           <div style={{ borderLeft: "1px solid var(--border-default)", paddingLeft: 10, minWidth: 0 }}>
-            <div style={{ fontSize: 10, fontWeight: 700, letterSpacing: 0.8, textTransform: "uppercase", color: "var(--esa-brown)", whiteSpace: "nowrap" }}>
+            <div style={{ fontSize: 10, fontWeight: 700, letterSpacing: 0.8, textTransform: "uppercase", color: "var(--brand-brown)", whiteSpace: "nowrap" }}>
               {BRAND.location}
             </div>
             <div style={{ fontSize: 12, fontWeight: 700, color: "var(--text-main)", whiteSpace: "nowrap" }}>

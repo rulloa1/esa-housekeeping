@@ -51,7 +51,7 @@ export default async function Login({ searchParams }: { searchParams: Promise<{ 
   const presetId = cookieStore.get("hotel_preset")?.value;
   const hotel = presetId ? getHotelConfig(presetId) : HOTEL_CONFIG;
 
-  const heroImg = hotel.photos?.hero || "/login-bg.jpg";
+  const heroImg = hotel.photos?.hero || "/hotels/demo/hero.jpg";
   const heroPortraitImg = hotel.photos?.heroPortrait || heroImg;
   const dynamicBackgroundCss = `
     .login-bg { background: ${SHADE}, url(${heroImg}) center / cover no-repeat, ${FALLBACK}; }

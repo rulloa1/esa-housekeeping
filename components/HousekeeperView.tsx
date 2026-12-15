@@ -234,9 +234,9 @@ export function HousekeeperView({ initialDocs, initialVersion, currentRole, staf
           {/* Staff Switcher & Shift Badge */}
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 10, marginBottom: 12 }}>
             <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-              <span style={{ fontSize: 13, fontWeight: 700, color: "var(--esa-brown)" }}>{staffName ? "My suites:" : "Housekeeper:"}</span>
+              <span style={{ fontSize: 13, fontWeight: 700, color: "var(--brand-brown)" }}>{staffName ? "My suites:" : "Housekeeper:"}</span>
               {staffName ? (
-                <span style={{ padding: "6px 12px", borderRadius: 8, fontWeight: 700, fontSize: 14, backgroundColor: "var(--esa-brown-soft)", color: "var(--esa-brown)" }}>
+                <span style={{ padding: "6px 12px", borderRadius: 8, fontWeight: 700, fontSize: 14, backgroundColor: "var(--brand-brown-soft)", color: "var(--brand-brown)" }}>
                   {staffName}
                 </span>
               ) : (
@@ -249,8 +249,8 @@ export function HousekeeperView({ initialDocs, initialVersion, currentRole, staf
                   border: "1px solid var(--border-default)",
                   fontWeight: 700,
                   fontSize: 14,
-                  backgroundColor: "var(--esa-brown-soft)",
-                  color: "var(--esa-brown)",
+                  backgroundColor: "var(--brand-brown-soft)",
+                  color: "var(--brand-brown)",
                   outline: "none",
                 }}
               >
@@ -278,7 +278,7 @@ export function HousekeeperView({ initialDocs, initialVersion, currentRole, staf
           <div className="hk-stats-grid">
             <div style={{ padding: "10px", borderRadius: 10, background: "var(--bg-muted)", textAlign: "center" }}>
               <div style={{ fontSize: 11, fontWeight: 700, color: "var(--text-muted)", textTransform: "uppercase" }}>Assigned</div>
-              <div style={{ fontSize: 22, fontWeight: 800, color: "var(--esa-brown)" }}>{stats.total}</div>
+              <div style={{ fontSize: 22, fontWeight: 800, color: "var(--brand-brown)" }}>{stats.total}</div>
             </div>
             <div style={{ padding: "10px", borderRadius: 10, background: "var(--st-clean-bg)", textAlign: "center" }}>
               <div style={{ fontSize: 11, fontWeight: 700, color: "var(--st-clean)", textTransform: "uppercase" }}>Done / Insp.</div>
@@ -300,7 +300,7 @@ export function HousekeeperView({ initialDocs, initialVersion, currentRole, staf
               <span style={{ fontWeight: 700, color: "var(--text-secondary)" }}>
                 Shift Progress: {stats.completed} of {stats.total} suites complete · {stats.estTimeFormatted} left
               </span>
-              <span style={{ fontWeight: 800, color: "var(--esa-green-dark)" }}>
+              <span style={{ fontWeight: 800, color: "var(--brand-green-dark)" }}>
                 {stats.total > 0 ? Math.round((stats.completed / stats.total) * 100) : 0}%
               </span>
             </div>
@@ -317,7 +317,7 @@ export function HousekeeperView({ initialDocs, initialVersion, currentRole, staf
                 style={{
                   width: `${stats.total > 0 ? Math.round((stats.completed / stats.total) * 100) : 0}%`,
                   height: "100%",
-                  backgroundColor: "var(--esa-green)",
+                  backgroundColor: "var(--brand-green)",
                   borderRadius: 4,
                   transition: "width 0.3s ease",
                 }}
@@ -337,9 +337,9 @@ export function HousekeeperView({ initialDocs, initialVersion, currentRole, staf
                   fontSize: 13,
                   fontWeight: 700,
                   border: "1px solid",
-                  borderColor: viewScope === "assigned" ? "var(--esa-green)" : "var(--border-default)",
-                  backgroundColor: viewScope === "assigned" ? "var(--esa-green-soft)" : "#FFFFFF",
-                  color: viewScope === "assigned" ? "var(--esa-green-dark)" : "var(--text-secondary)",
+                  borderColor: viewScope === "assigned" ? "var(--brand-green)" : "var(--border-default)",
+                  backgroundColor: viewScope === "assigned" ? "var(--brand-green-soft)" : "#FFFFFF",
+                  color: viewScope === "assigned" ? "var(--brand-green-dark)" : "var(--text-secondary)",
                   cursor: "pointer",
                 }}
               >
@@ -354,9 +354,9 @@ export function HousekeeperView({ initialDocs, initialVersion, currentRole, staf
                   fontSize: 13,
                   fontWeight: 700,
                   border: "1px solid",
-                  borderColor: viewScope === "all" ? "var(--esa-green)" : "var(--border-default)",
-                  backgroundColor: viewScope === "all" ? "var(--esa-green-soft)" : "#FFFFFF",
-                  color: viewScope === "all" ? "var(--esa-green-dark)" : "var(--text-secondary)",
+                  borderColor: viewScope === "all" ? "var(--brand-green)" : "var(--border-default)",
+                  backgroundColor: viewScope === "all" ? "var(--brand-green-soft)" : "#FFFFFF",
+                  color: viewScope === "all" ? "var(--brand-green-dark)" : "var(--text-secondary)",
                   cursor: "pointer",
                 }}
               >
@@ -453,7 +453,7 @@ export function HousekeeperView({ initialDocs, initialVersion, currentRole, staf
               bottom: 24,
               left: "50%",
               transform: "translateX(-50%)",
-              backgroundColor: "var(--esa-brown-dark)",
+              backgroundColor: "var(--brand-brown-dark)",
               color: "#FFFFFF",
               padding: "12px 24px",
               borderRadius: "var(--radius-pill)",
@@ -500,7 +500,7 @@ export function HousekeeperView({ initialDocs, initialVersion, currentRole, staf
                   style={{
                     padding: "8px 16px",
                     borderRadius: "var(--radius-pill)",
-                    backgroundColor: "var(--esa-green)",
+                    backgroundColor: "var(--brand-green)",
                     color: "#FFFFFF",
                     fontSize: 13,
                     fontWeight: 700,
@@ -562,7 +562,7 @@ export function HousekeeperView({ initialDocs, initialVersion, currentRole, staf
                 style={{
                   padding: "8px 16px",
                   borderRadius: "var(--radius-pill)",
-                  backgroundColor: "var(--esa-brown)",
+                  backgroundColor: "var(--brand-brown)",
                   color: "#FFFFFF",
                   fontSize: 13,
                   fontWeight: 700,
@@ -805,7 +805,7 @@ export function HousekeeperView({ initialDocs, initialVersion, currentRole, staf
                         style={{
                           width: `${checkPercent}%`,
                           height: "100%",
-                          backgroundColor: checkPercent === 100 ? "var(--st-clean)" : "var(--esa-green)",
+                          backgroundColor: checkPercent === 100 ? "var(--st-clean)" : "var(--brand-green)",
                           transition: "width 0.2s ease",
                         }}
                       />
@@ -825,7 +825,7 @@ export function HousekeeperView({ initialDocs, initialVersion, currentRole, staf
                           padding: "12px 14px",
                           borderRadius: 8,
                           border: "none",
-                          backgroundColor: "var(--esa-green)",
+                          backgroundColor: "var(--brand-green)",
                           color: "#FFFFFF",
                           fontSize: 13,
                           fontWeight: 700,

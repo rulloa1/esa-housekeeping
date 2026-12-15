@@ -353,7 +353,7 @@ export function RoomHistoryDrawer({ room, onClose, canManage = false, userName, 
           {/* Supply Requests */}
           {supplies.length > 0 && (
             <div>
-              <h3 style={{ margin: "0 0 8px", fontSize: 14, fontWeight: 700, color: "var(--esa-brown)" }}>
+              <h3 style={{ margin: "0 0 8px", fontSize: 14, fontWeight: 700, color: "var(--brand-brown)" }}>
                 Supply Requests ({supplies.length})
               </h3>
               <div style={{ display: "grid", gap: 8 }}>
@@ -408,7 +408,7 @@ export function RoomHistoryDrawer({ room, onClose, canManage = false, userName, 
 
           {/* Activity Timeline */}
           <div>
-            <h3 style={{ margin: "0 0 12px", fontSize: 14, fontWeight: 700, color: "var(--esa-brown)" }}>
+            <h3 style={{ margin: "0 0 12px", fontSize: 14, fontWeight: 700, color: "var(--brand-brown)" }}>
               Shift Activity Log
             </h3>
             {history.length === 0 ? (
@@ -425,7 +425,7 @@ export function RoomHistoryDrawer({ room, onClose, canManage = false, userName, 
                         width: 10,
                         height: 10,
                         borderRadius: "50%",
-                        background: "var(--esa-green)",
+                        background: "var(--brand-green)",
                       }}
                     />
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>

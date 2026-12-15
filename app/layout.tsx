@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   applicationName: `${HOTEL_CONFIG.shortName} Operations`,
   appleWebApp: { title: `${HOTEL_CONFIG.shortName} Operations`, capable: true, statusBarStyle: "default" },
   icons: {
-    icon: HOTEL_CONFIG.logoUrl || "/esa-logo.png",
+    icon: "/icon.png",
     apple: "/apple-icon.png",
   },
 };
@@ -35,10 +35,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       --color-primary: ${hotel.theme.primary};
       --color-primary-hover: ${hotel.theme.primaryHover};
       --color-accent: ${hotel.theme.accent};
-      --esa-green: ${hotel.theme.primary};
-      --esa-green-dark: ${hotel.theme.primaryDark};
-      --esa-green-hover: ${hotel.theme.primaryHover};
-      --esa-amber: ${hotel.theme.accent};
+      --brand-green: ${hotel.theme.primary};
+      --brand-green-dark: ${hotel.theme.primaryDark};
+      --brand-green-hover: ${hotel.theme.primaryHover};
+      --brand-amber: ${hotel.theme.accent};
     }
   `;
 

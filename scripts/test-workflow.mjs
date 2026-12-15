@@ -1,5 +1,5 @@
 // End-to-end Operational Workflow Test Suite
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 
 const BASE_URL = process.env.TEST_URL || "http://localhost:3333";
 
@@ -15,7 +15,7 @@ function getCookieFromResponse(res) {
 
 async function runTests() {
   console.log("=================================================");
-  console.log("STARTING ESA HOUSEKEEPING END-TO-END TEST SUITE");
+  console.log("STARTING HOUSEKEEPING OPS END-TO-END TEST SUITE");
   console.log(`Target: ${BASE_URL}`);
   console.log("=================================================\n");
 

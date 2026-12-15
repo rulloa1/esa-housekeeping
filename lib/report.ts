@@ -1,4 +1,4 @@
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 // Shift report for one hotel day, worked out from each suite's history and guest requests.
 // Read-only. Each suite keeps its last 50 history entries, so busy suites cover about the last
 // week; older days show what is still in history.

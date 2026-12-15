@@ -10,7 +10,7 @@ interface HotelSwitcherModalProps {
 }
 
 export function HotelSwitcherModal({ isOpen, onClose }: HotelSwitcherModalProps) {
-  const [selectedId, setSelectedId] = useState<string>("esa");
+  const [selectedId, setSelectedId] = useState<string>("demo");
   const [switching, setSwitching] = useState(false);
   const dialogRef = useRef<HTMLDivElement>(null);
 

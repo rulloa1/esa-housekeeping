@@ -10,7 +10,7 @@ export const dynamic = "force-dynamic";
 export const ONITY_LOCK_CONFIG = {
   vendor: "Onity Commercial Locking Solutions",
   model: "Onity Trillium RFID / BLE DirectKey™",
-  propertySiteCode: "ESA-IAH-7842",
+  propertySiteCode: "DEMO-IAH-7842",
   defaultFirmware: "v4.2.1-SECURE",
   supportedFrequencies: ["13.56 MHz (Mifare RFID / NFC)", "2.4 GHz Bluetooth Low Energy (DirectKey)"],
   encryption: "AES-256-GCM / HMAC-SHA256 Multi-Sector",

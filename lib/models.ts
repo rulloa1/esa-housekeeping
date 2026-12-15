@@ -1,4 +1,4 @@
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 // Domain Models & Types
 
 export type Role = "housekeeper" | "supervisor" | "admin" | "housekeeping" | "frontdesk";
@@ -125,7 +125,7 @@ export interface RoomDoc {
 
 export type SuiteDocs = Record<string, RoomDoc>;
 
-// Checklist template for Extended Stay America Suites
+// Checklist template for Demo Suites
 export const DEFAULT_CHECKLIST_TEMPLATE: ChecklistItem[] = [
   // Bedroom
   { id: "bed_linens", category: "bedroom", label: "Strip & replace bedding/linens with fresh hotel sheets", mandatory: true },

@@ -50,7 +50,7 @@ const TEXT = {
   },
 } as const;
 
-// Staff home: operations portals in the ESA brand.
+// Staff home: operations portals in the hotel brand.
 export default async function Home() {
   const session = await getSession();
   if (!session) redirect("/login");
@@ -71,7 +71,7 @@ export default async function Home() {
         background: primary ? BRAND.green : "#fff",
         color: primary ? "#fff" : BRAND.text,
         border: primary ? `1px solid ${BRAND.green}` : `1px solid ${BRAND.border}`,
-        boxShadow: "0 1px 2px rgba(72,55,41,.08)",
+        boxShadow: "0 1px 2px rgba(30,41,59,.08)",
       }}
     >
       <span style={{ flex: 1 }}>

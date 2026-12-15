@@ -5,7 +5,7 @@ import { LockProgrammerStation } from "@/components/LockProgrammerStation";
 
 export const dynamic = "force-dynamic";
 export const metadata = {
-  title: "Onity Lock Programmer & Key Encoder | Extended Stay America Houston IAH",
+  title: "Onity Lock Programmer & Key Encoder | Demo Suites Houston IAH",
 };
 
 export default async function LockProgrammerPage() {

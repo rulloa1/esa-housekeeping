@@ -1,4 +1,4 @@
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 // Today's departures and arrivals, pasted from the property system's reports (any list of suite
 // numbers works: one per line, commas, spaces). Marks departures as checkouts needing a turnover,
 // and raises arrivals' priority so they're cleaned before 3 PM check-in.

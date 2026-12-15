@@ -62,17 +62,17 @@ export interface HotelPreset {
 }
 
 export const HOTEL_PRESETS: Record<string, HotelPreset> = {
-  // 1. Extended Stay America Suites (Default)
-  esa: {
-    id: "esa",
-    name: "Extended Stay America Suites",
-    shortName: "ESA",
+  // 1. Demo Suites (Default). A fictional property for the demo; not a real hotel brand.
+  demo: {
+    id: "demo",
+    name: "Demo Suites",
+    shortName: "Demo",
     location: "Houston IAH Airport",
-    address: "1500 N Sam Houston Pkwy E, Houston, TX 77032",
-    phone: "(281) 442-8888",
+    address: "100 Demo Way, Houston, TX 77032",
+    phone: "(555) 010-0100",
     tagline: "Housekeeping Operations & Guest Portal",
     department: "Housekeeping",
-    logoUrl: "/esa-logo.png",
+    logoUrl: "/hotels/demo/logo.svg",
     theme: {
       primary: "#1E3A8A", // Luxury Navy
       primaryDark: "#172554",
@@ -98,15 +98,15 @@ export const HOTEL_PRESETS: Record<string, HotelPreset> = {
       hasRoomService: false,
     },
     photos: {
-      hero: "/hotels/esa/hero.jpg",
-      heroPortrait: "/hotels/esa/hero-portrait.jpg",
-      suite: "/hotels/esa/suite.jpg",
-      lobby: "/hotels/esa/lobby.jpg",
-      pool: "/hotels/esa/pool.jpg",
-      dining: "/hotels/esa/dining.jpg",
+      hero: "/hotels/demo/hero.jpg",
+      heroPortrait: "/hotels/demo/hero-portrait.jpg",
+      suite: "/hotels/demo/suite.jpg",
+      lobby: "/hotels/demo/lobby.jpg",
+      pool: "/hotels/demo/pool.jpg",
+      dining: "/hotels/demo/dining.jpg",
     },
     details: {
-      wifiSsid: "ESA_Guest_IAH",
+      wifiSsid: "DemoSuites_Guest",
       breakfast: {
         name: "Grab & Go Breakfast",
         hours: "6:00 – 9:30 AM",
@@ -432,15 +432,15 @@ export const HOTEL_PRESETS: Record<string, HotelPreset> = {
 /**
  * Active Hotel Selector
  * Set HOTEL_PRESET in your environment to switch properties on the fly.
- * Supported presets: "esa", "hilton", "marriott", "hyatt", "boutique", "custom"
+ * Supported presets: "demo", "hilton", "marriott", "hyatt", "boutique", "custom"
  */
 export const ACTIVE_HOTEL_ID =
   (process.env.NEXT_PUBLIC_HOTEL_PRESET as keyof typeof HOTEL_PRESETS) ||
   (process.env.HOTEL_PRESET as keyof typeof HOTEL_PRESETS) ||
-  "esa";
+  "demo";
 
 export function getHotelConfig(presetId: string = ACTIVE_HOTEL_ID): HotelPreset {
-  return HOTEL_PRESETS[presetId] || HOTEL_PRESETS.esa;
+  return HOTEL_PRESETS[presetId] || HOTEL_PRESETS.demo;
 }
 
 export const HOTEL_CONFIG = getHotelConfig();

@@ -1,4 +1,4 @@
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 // Sign-in activity for administrators: who signed in, when, on what kind of device, and wrong-PIN
 // attempts and lockouts. Kept in one Redis list, hk:signins, newest 500 entries only.
 // Never records a PIN or an IP address.

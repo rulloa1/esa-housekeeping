@@ -137,7 +137,7 @@ export function LockProgrammerStation({ currentRole }: { currentRole: string }) 
       setOtaStatus("success");
       setAlertNotice({
         type: "success",
-        msg: `OTA Programming Complete! Suite ${selectedSuite} lock updated (Site ESA-IAH-7842, RTC Clock Calibrated).`,
+        msg: `OTA Programming Complete! Suite ${selectedSuite} lock updated (Site DEMO-IAH-7842, RTC Clock Calibrated).`,
       });
       setTimeout(() => setOtaStatus("idle"), 4000);
     } catch (err: unknown) {
@@ -167,7 +167,7 @@ export function LockProgrammerStation({ currentRole }: { currentRole: string }) 
           setBleStatus("success");
           setAlertNotice({
             type: "success",
-            msg: `Lock programmed successfully! Suite ${selectedSuite} initialized with Site Code ESA-IAH-7842 and RTC Clock synced.`,
+            msg: `Lock programmed successfully! Suite ${selectedSuite} initialized with Site Code DEMO-IAH-7842 and RTC Clock synced.`,
           });
         }, 1200);
       }, 1000);
@@ -208,7 +208,7 @@ export function LockProgrammerStation({ currentRole }: { currentRole: string }) 
     setNfcMessage(`Hold RFID keycard / Mifare tag against top of device...`);
 
     const cardPayload = {
-      property: "ESA-IAH-7842",
+      property: "DEMO-IAH-7842",
       suite: selectedSuite,
       type: cardType,
       issuedAt: new Date().toISOString(),
@@ -223,7 +223,7 @@ export function LockProgrammerStation({ currentRole }: { currentRole: string }) 
         await ndef.write({
           records: [
             { recordType: "text", data: JSON.stringify(cardPayload) },
-            { recordType: "url", data: `https://esa-housekeeping.theroyeffect.com/guest/${selectedSuite}` },
+            { recordType: "url", data: `${window.location.origin}/guest/${selectedSuite}` },
           ],
         });
         playSolenoidChime();
@@ -272,7 +272,7 @@ export function LockProgrammerStation({ currentRole }: { currentRole: string }) 
     } else {
       setTimeout(async () => {
         newLogs.push(`[${new Date().toLocaleTimeString()}] CommLink Emulation: Connected to Service Port under lever.`);
-        newLogs.push(`[${new Date().toLocaleTimeString()}] Writing Suite ID ${selectedSuite} & Property ESA-IAH-7842...`);
+        newLogs.push(`[${new Date().toLocaleTimeString()}] Writing Suite ID ${selectedSuite} & Property DEMO-IAH-7842...`);
         newLogs.push(`[${new Date().toLocaleTimeString()}] Master Clock Calibrated. Solenoid verified.`);
         setSerialLogs([...newLogs]);
         setSerialStatus("success");
@@ -408,7 +408,7 @@ export function LockProgrammerStation({ currentRole }: { currentRole: string }) 
             >
               Onity DirectKey™ &amp; RFID Suite
             </span>
-            <span style={{ fontSize: 12, color: "#94A3B8" }}>Site: <strong>ESA-IAH-7842</strong></span>
+            <span style={{ fontSize: 12, color: "#94A3B8" }}>Site: <strong>DEMO-IAH-7842</strong></span>
 
             {/* iOS / iPad Badge */}
             {isIOS && (
@@ -983,7 +983,7 @@ export function LockProgrammerStation({ currentRole }: { currentRole: string }) 
                   }}
                 >
                   <div style={{ fontSize: 12, color: "#334155", marginBottom: 8, lineHeight: 1.5 }}>
-                    Walk to Suite {selectedSuite}. Your iPhone/iPad will calibrate the lock&apos;s real-time clock, push the latest ESA-IAH-7842 security keys, and verify the door latch.
+                    Walk to Suite {selectedSuite}. Your iPhone/iPad will calibrate the lock&apos;s real-time clock, push the latest DEMO-IAH-7842 security keys, and verify the door latch.
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 11, color: "#059669", fontWeight: 700 }}>
                     <span>✓</span>
@@ -1491,7 +1491,7 @@ export function LockProgrammerStation({ currentRole }: { currentRole: string }) 
                 Official Onity™ Lock Management &amp; Mobile Setup
               </h2>
               <p style={{ margin: "2px 0 0", color: "#64748B", fontSize: 13 }}>
-                Commercial procedures for iPhone, iPad, and desktop lock management at Extended Stay America.
+                Commercial procedures for iPhone, iPad, and desktop lock management at Demo Suites.
               </p>
             </div>
           </div>
@@ -1523,7 +1523,7 @@ export function LockProgrammerStation({ currentRole }: { currentRole: string }) 
               </p>
               <ul style={{ paddingLeft: 18, fontSize: 12, color: "#334155" }}>
                 <li><strong>Server:</strong> Windows PC / Server running OnPortal Client with Microsoft SQL Server.</li>
-                <li><strong>Property Code:</strong> Initialized with Hotel Code <code>ESA-IAH-7842</code>.</li>
+                <li><strong>Property Code:</strong> Initialized with Hotel Code <code>DEMO-IAH-7842</code>.</li>
                 <li><strong>PMS Interface:</strong> FIAS protocol on TCP port 5000 links room reservations to keys.</li>
               </ul>
             </div>

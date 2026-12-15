@@ -4,7 +4,7 @@ import type { MetadataRoute } from "next";
 // lock-screen notifications.
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "ESA Housekeeping · Houston IAH",
+    name: "Housekeeping Ops · Houston IAH",
     short_name: "Housekeeping",
     start_url: "/staff",
     scope: "/",

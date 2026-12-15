@@ -99,8 +99,8 @@ const TEXT = {
   },
 };
 
-const ink = "#483729";
-const green = "#338802";
+const ink = "#1E293B";
+const green = "#1E3A8A";
 
 // Simple line icons; they take the colour of their container.
 const icon = (d: string, size = 26) => (

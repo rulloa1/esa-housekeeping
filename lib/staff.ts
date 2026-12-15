@@ -1,4 +1,4 @@
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 // Staff roster: each person gets their own PIN, so the history shows who did what and one
 // person's access can be switched off without changing everyone's PIN.
 //

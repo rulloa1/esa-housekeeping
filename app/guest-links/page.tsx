@@ -30,7 +30,7 @@ export default async function GuestLinks() {
       <div className="no-print">
         <NavigationHeader currentRole={role} />
       </div>
-      <main style={{ maxWidth: 1000, margin: "0 auto", padding: "24px 16px", color: "#483729" }}>
+      <main style={{ maxWidth: 1000, margin: "0 auto", padding: "24px 16px", color: "#1E293B" }}>
         <style>{`@media print { .no-print { display: none } main { padding: 0 } } .card { break-inside: avoid }`}</style>
         <div className="no-print">
         <PageBanner
@@ -43,13 +43,13 @@ export default async function GuestLinks() {
       </div>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))", gap: 14 }}>
         {cards.map((c) => (
-          <div key={c.suite} className="card" style={{ border: "1px solid #DBDEDB", borderTop: "6px solid #338802", borderRadius: 4, padding: 16, textAlign: "center" }}>
+          <div key={c.suite} className="card" style={{ border: "1px solid #DBDEDB", borderTop: "6px solid #1E3A8A", borderRadius: 4, padding: 16, textAlign: "center" }}>
             <div style={{ display: "flex", justifyContent: "center", marginBottom: 10 }}><BrandLogo height={32} /></div>
             <div style={{ fontSize: 12, letterSpacing: 1, textTransform: "uppercase", color: "#7a6a5d" }}>Housekeeping requests · Limpieza</div>
             <div style={{ fontSize: 26, fontWeight: 700, margin: "4px 0 10px" }}>Suite {c.suite}</div>
             <div style={{ width: 150, margin: "0 auto" }} dangerouslySetInnerHTML={{ __html: c.svg }} />
             <div style={{ fontSize: 13, color: "#7a6a5d", marginTop: 10 }}>Scan with your phone camera<br />Escanea con la cámara de tu teléfono</div>
-            <a className="no-print" href={c.url} style={{ color: "#338802", display: "block", marginTop: 8, fontSize: 12, wordBreak: "break-all" }}>
+            <a className="no-print" href={c.url} style={{ color: "#1E3A8A", display: "block", marginTop: 8, fontSize: 12, wordBreak: "break-all" }}>
               Open page
             </a>
           </div>

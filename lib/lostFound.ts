@@ -1,4 +1,4 @@
-// Extended Stay America Suites — Houston IAH Airport
+// Demo Suites — Houston IAH Airport
 // Lost & found log: items staff find in suites or around the hotel, held until returned or
 // disposed of. One Redis hash, hk:lostfound (item id -> JSON LostItem). Nothing is ever deleted;
 // closed items stay in the log as the record of what happened to them.

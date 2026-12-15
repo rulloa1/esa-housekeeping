@@ -17,7 +17,7 @@ const COMMON_FAIL_REASONS = [
   "Bathroom mirror or chrome streaked",
   "Toilet bowl or base not clean",
   "Microwave / Stovetop grease residue",
-  "Missing ESA bath towels or amenities",
+  "Missing bath towels or amenities",
   "Odor / Thermostat not set to 70°F",
   "Linen wrinkled or improperly tucked",
 ];
@@ -104,7 +104,7 @@ export function InspectionModal({ room, onClose, onComplete }: InspectionModalPr
         body: JSON.stringify({
           action: "inspect_pass",
           inspectionCategories: categories,
-          inspectionNotes: notes || "Room passed full ESA inspection standards.",
+          inspectionNotes: notes || "Room passed full inspection standards.",
         }),
       });
       const data = await res.json();

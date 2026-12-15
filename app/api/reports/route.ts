@@ -20,7 +20,7 @@ export async function GET(req: Request) {
   return new NextResponse(csv, {
     headers: {
       "Content-Type": "text/csv; charset=utf-8",
-      "Content-Disposition": `attachment; filename="esa-iah-shift-report-${asked}.csv"`,
+      "Content-Disposition": `attachment; filename="demo-iah-shift-report-${asked}.csv"`,
       "Cache-Control": "no-store",
     },
   });
